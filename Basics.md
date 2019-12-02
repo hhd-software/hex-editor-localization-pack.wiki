@@ -23,7 +23,7 @@ Both 32-bit and 64-bit OS versions are supported.
 
 .NET 4.0 Client Profile is required. It can be installed using Windows Update or downloaded directly from Microsoft Web Site: 
 
-[[http://www.microsoft.com/download/en/details.aspx?id=24872]]
+http://www.microsoft.com/download/en/details.aspx?id=24872
 
 ## Basic Usage
 
@@ -31,7 +31,7 @@ After you launch Language Pack Editor, use the **File » Open…** command to op
 
 Language Pack Editor's main window is shown below:
 
-{{images/main.png|Language Pack Editor's Main Window}}
+![Language Pack Editor's Main Window](images/main.png)
 
 By default, Language Pack Editor loads and initializes all languages. Use the drop-down at the top-right to enable or disable specific languages. There is a list of modules below the menu. In order to complete the translation, all strings in all modules must be localized.
 
@@ -47,11 +47,11 @@ Note that status indicators take into account the current list of enabled langua
 
 After you select one of the modules, the list of strings in the selected modules is displayed.
 
-{{images/strings.png|Module strings}}
+![Module strings](images/strings.png)
 
 For each string, its title (sometimes with short description), original English string and all localized strings for all enabled languages are displayed. For each string, the same status color sign is displayed. The whole list is sorted so red strings come first, followed by yellow strings and followed by green strings. After you fill corresponding fields, status signs are automatically updated.
 
-You can use the //search// feature to find a string within a current module. String searching is case insensitive. Language Pack Editor searches for a string within all enabled languages, taking into account each language case sensitivity rules. To start searching, execute the **Edit » Find…** command.
+You can use the *search* feature to find a string within a current module. String searching is case insensitive. Language Pack Editor searches for a string within all enabled languages, taking into account each language case sensitivity rules. To start searching, execute the **Edit » Find…** command.
 
 Language Pack Editor works with strings of two types: *message* and *enumeration*. The difference between the two is that a message consists of a single string, while enumeration consists of multiple strings.
 
