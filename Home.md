@@ -14,4 +14,4 @@ Language Pack Editor is a simple application that greatly simplifies the process
 
 We recommend you to check the following Microsoft Language Portal for translation of common terms. This web site allows you to type the common term in English, select the language and see how it is translated in various Microsoft products:
 
-http://www.microsoft.com/Language/en-US/Default.aspx
+[Microsoft Language Portal](https://www.microsoft.com/en-us/language/Search)
